@@ -2,7 +2,7 @@
 
 A pocket arcade for the hardware you own. Catalog your gaming devices, try PC builds and work out who should play on which machine. The illustrations are drawn in code, including the little pilot watching the sunset.
 
-[Open the demo](https://jamesarslan.com/fun/rigarcade/) · [Plan a game night](https://jamesarslan.com/fun/rigarcade/#party) · [PC lab](https://jamesarslan.com/fun/rigarcade/#lab) · [MIT](LICENSE)
+[Open the demo](https://jamesarslan.com/fun/rigarcade/) · [Plan a game night](https://jamesarslan.com/fun/rigarcade/#party) · [PC lab](https://jamesarslan.com/fun/rigarcade/#lab) · [MITNC-1.0](LICENSE)
 
 ![Power level and eight illustrated gaming devices](docs/preview.webp)
 
