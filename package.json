@@ -2,7 +2,7 @@
   "name": "rigarcade",
   "version": "1.0.0",
   "type": "module",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "private": true,
   "scripts": {
     "dev": "vite",
